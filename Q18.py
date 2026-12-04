@@ -1,0 +1,6 @@
+a = float(input("Cube side: "))
+print("Cube volume =", a ** 3)
+l = float(input("Cuboid length: "))
+b = float(input("Cuboid breadth: "))
+h = float(input("Cuboid height: "))
+print("Cuboid volume =", l * b * h)

@@ -1,0 +1,5 @@
+print(10, type(10))
+print(2.5, type(2.5))
+print(3 + 4j, type(3 + 4j))
+print("hi", type("hi"))
+print(True, type(True))
